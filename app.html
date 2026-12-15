@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#070B16">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mandate Mirror · Dashboard</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400;500&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Kannada:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/assistant.css">
+</head>
+<body>
+
+<div class="shell">
+<nav class="side" aria-label="Sections">
+<a class="brand" href="index.html"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path d="M15 4H11a8 8 0 0 0-8 8v8a8 8 0 0 0 8 8h4Z" fill="#8189FF"/><path d="M17 4h4a8 8 0 0 1 8 8v8a8 8 0 0 1-8 8h-4" fill="none" stroke="#C9CDEB" stroke-width="2"/><rect x="15.2" y="2" width="1.6" height="28" rx=".8" fill="#F2A33A"/></svg>Mandate Mirror</a>
+<a class="nl" href="#queue" data-v="queue"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h7"/><circle cx="18" cy="16" r="3"/></svg><span data-i="nav_queue">Approvals</span></span><span class="badge num" id="navCount">0</span></a>
+<a class="nl" href="#gap" data-v="gap"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="7" height="16" rx="2"/><rect x="14" y="4" width="7" height="16" rx="2"/></svg><span data-i="nav_gap">Check an offer</span></span></a>
+<div class="grp">Money</div>
+<a class="nl" href="#autopays" data-v="autopays"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.7L20 8M20 4v4h-4M20 12a8 8 0 0 1-13.7 5.7L4 16M4 20v-4h4"/></svg><span data-i="nav_autopays">All AutoPays</span></span></a>
+<a class="nl" href="#cash" data-v="cash"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-5 4 3 8-8"/><path d="M14 7h6v6"/></svg><span data-i="nav_cash">Cash-flow guard</span></span><span class="badge warnb num hide" id="cashBadge">!</span></a>
+<a class="nl" href="#scan" data-v="scan"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.3-4.3"/></svg><span data-i="nav_scan">Hidden subscriptions</span></span></a>
+<div class="grp">Protection</div>
+<a class="nl" href="#disputes" data-v="disputes"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h10l4 4v12H5z"/><path d="M9 12h6M9 16h4"/></svg><span data-i="nav_disputes">Disputes</span></span><span class="badge tealb num hide" id="dispCount">0</span></a>
+<a class="nl" href="#ledger" data-v="ledger"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span data-i="nav_ledger">Consent ledger</span></span></a>
+<a class="nl" href="#merchants" data-v="merchants"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span data-i="nav_merchants">Merchant scores</span></span></a>
+<div class="grp">About</div>
+<a class="nl" href="#how" data-v="how"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span data-i="nav_how">How it works</span></span></a>
+<a class="nl" href="#eval" data-v="eval"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><span data-i="nav_eval">Accuracy</span></span></a>
+<a class="nl" href="#evidence" data-v="evidence"><span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v4l4 11a2 2 0 0 1-2 3H7a2 2 0 0 1-2-3l4-11z"/><path d="M8 14h8"/></svg><span data-i="nav_evidence">Field evidence</span></span></a>
+<div class="sidefoot" id="guardNote"></div>
+</nav>
+<div class="col">
+<header class="top">
+<div class="topin">
+<a class="mobilebrand brand" href="index.html" aria-label="Mandate Mirror home"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path d="M15 4H11a8 8 0 0 0-8 8v8a8 8 0 0 0 8 8h4Z" fill="#8189FF"/><path d="M17 4h4a8 8 0 0 1 8 8v8a8 8 0 0 1-8 8h-4" fill="none" stroke="#C9CDEB" stroke-width="2"/><rect x="15.2" y="2" width="1.6" height="28" rx=".8" fill="#F2A33A"/></svg></a>
+<div class="acct"><span class="dot">KS</span><span><b>Kaveri Sample Bank</b> · Savings XX4521 · Card ••4417</span></div>
+<div class="topact">
+<div class="seg" role="group" aria-label="Language"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="kn" aria-pressed="false">ಕನ್ನಡ</button></div>
+<button class="btn pri" id="pitchBtn" data-i="pitch">Pitch mode</button>
+<button class="btn" id="tourBtn" data-i="tour">Demo tour</button>
+<button class="btn icon" id="setBtn" aria-label="Settings"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg></button>
+</div>
+</div>
+</header>
+<main>
+<div class="figs" id="figs"></div>
+
+<!-- APPROVALS -->
+<section class="view" id="v-queue">
+<div class="hero">
+<h1 id="heroTitle">Nothing leaves your account without your yes</h1>
+<p data-i="heroSub">Every AutoPay, card mandate and e-NACH debit is held here first. Approve it, block it, or let it expire and it is blocked for you.</p>
+<div class="controls">
+<label class="switch"><input type="checkbox" id="holdAll" checked> <span data-i="holdAll">Hold every debit for my approval</span></label>
+<label class="switch"><input type="checkbox" id="live" checked> <span data-i="live">Live phone feed</span></label>
+<button class="btn" id="simBtn" data-i="sim">Simulate incoming alert</button>
+<span class="phonelink hide" id="phoneLink"></span>
+<span style="flex:1"></span>
+<button class="btn ghost" id="resetBtn" data-i="reset">Reset demo</button>
+</div>
+</div>
+<div class="qgrid">
+<div>
+<div class="qhead"><h2 id="qTitle">Waiting for you</h2><span class="small" data-i="qNote">Sorted by risk. Unanswered debits are blocked when their timer ends.</span></div>
+<div id="queue"></div>
+</div>
+<aside aria-label="Simulated phone notifications" class="pcol">
+<div class="phone" id="phone">
+<div class="pbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+<div class="ptitle"><b>Messages</b><span>Notification access on</span></div>
+<div class="plist" id="phoneList"></div>
+</div>
+<div class="paste" id="pasteBox">
+<h3>Paste any bank SMS</h3>
+<p class="small">The parser reads amount, merchant, mandate reference, date, account and UPI ID from free text. Try one of yours.</p>
+<textarea id="smsIn" rows="4" placeholder="Rs 499.00 will be debited from A/c XX4521 on 14-12-2026 towards ..."></textarea>
+<div class="row"><button class="btn pri" id="parseBtn">Read this message</button><span class="small">Samples:</span><span id="samples" class="chips"></span></div>
+<div id="parseOut"></div>
+</div>
+</aside>
+</div>
+</section>
+
+<!-- OFFER CHECK -->
+<section class="view hide" id="v-gap">
+<div class="tbar"><h2 data-i="gapTitle">Does the AutoPay match what you were promised?</h2></div>
+<p class="small" style="margin-top:-8px;max-width:78ch">Before you approve a new AutoPay, compare the offer screen with the mandate screen. Fixed rules read the amount, the limit, how often, any free trial and whether the first debit is immediate. Every finding shows the exact words it came from. Nothing here is a guess from an AI model.</p>
+<div class="row" style="margin:12px 0"><span class="small">Try:</span><span class="chips" id="gapPresets"></span></div>
+<div class="gapin">
+<label>What the app or website promised<textarea id="gOffer" rows="5" placeholder="Free for 7 days, then ₹199 per month. Cancel anytime."></textarea></label>
+<label>The AutoPay mandate you are asked to approve<textarea id="gMand" rows="5" placeholder="Approve UPI AutoPay of up to ₹499 for StreamPlus, monthly. First debit: today. Validity: 1 year."></textarea></label>
+</div>
+<div class="row" style="margin:12px 0 18px"><button class="btn pri" id="gRun">Compare</button><span class="small">The phone app would read both screens with on-device OCR. Here, type or paste the text.</span></div>
+<div id="gapOut"></div>
+</section>
+
+<!-- AUTOPAYS -->
+<section class="view hide" id="v-autopays">
+<div class="tbar"><h2 data-i="apTitle">All AutoPays in one place</h2>
+<input id="q" type="search" placeholder="Search merchant" aria-label="Search merchant">
+<select id="catF" aria-label="Filter by type"></select></div>
+<p class="sumline" id="apSum"></p>
+<div class="scroll"><table class="stack" id="apTable"></table></div>
+<p class="small note">Since 31 Dec 2025, NPCI requires every UPI app to show all your UPI AutoPay mandates, including ones made in other apps (circular OC-223). Mandate Mirror adds card mandates, e-NACH and wallet reloads to that view, and puts a consent check in front of each debit.</p>
+</section>
+
+<!-- CASH FLOW -->
+<section class="view hide" id="v-cash">
+<div class="tbar"><h2 data-i="cashTitle">Will every AutoPay clear this month?</h2></div>
+<p class="small" style="margin-top:-8px">Forecast of your balance for the next 35 days, from your AutoPays, approved debits, salary and average daily spending. Debits that fail your consent check are left out, because Mandate Mirror blocks them.</p>
+<div class="cashin" id="cashIn"></div>
+<div id="cashCall"></div>
+<div class="chartbox"><svg id="cashChart" viewBox="0 0 860 300" role="img" aria-label="Projected balance"></svg><div class="tip hide" id="cashTip"></div></div>
+<h3 class="sub">Upcoming debits</h3>
+<div class="scroll"><table class="stack" id="cashTable"></table></div>
+</section>
+
+<!-- STATEMENT SCAN -->
+<section class="view hide" id="v-scan">
+<div class="tbar"><h2 data-i="scanTitle">Find subscriptions you forgot about</h2></div>
+<p class="small" style="margin-top:-8px;max-width:75ch">Mandate Mirror reads a bank statement, groups debits by merchant and looks for a steady rhythm: weekly, monthly, quarterly or yearly. It then checks each one against your AutoPays. In the real product the statement would come through the RBI Account Aggregator framework, with your consent, instead of a file.</p>
+<div class="row" style="margin:14px 0 18px">
+<button class="btn pri" id="scanSample">Scan sample statement (6 months)</button>
+<label class="btn" for="csvIn">Upload a CSV statement</label><input type="file" id="csvIn" accept=".csv,text/csv" class="vh">
+<button class="btn ghost" id="csvDl">Download the sample CSV</button>
+</div>
+<div id="scanOut"><div class="empty"><b>No statement scanned yet</b>Scan the sample, or upload a CSV with date, description and debit columns. The file stays in this browser.</div></div>
+</section>
+
+<!-- DISPUTES -->
+<section class="view hide" id="v-disputes">
+<div class="tbar"><h2 data-i="dispTitle">Get your money back</h2></div>
+<p class="small" style="margin-top:-8px;max-width:75ch">For money that already left: Mandate Mirror drafts the complaint to your bank, attaches the proof from your consent ledger, and tracks the deadlines. If the bank does not reply within 30 days, or you are not satisfied with its reply, you can take it to the RBI Ombudsman.</p>
+<div id="dispList"></div>
+</section>
+
+<!-- LEDGER -->
+<section class="view hide" id="v-ledger">
+<div class="tbar"><h2 data-i="ledTitle">Consent ledger</h2>
+<div class="seg" role="group" aria-label="Ledger view"><button data-lt="dec" aria-pressed="true">Decisions</button><button data-lt="all" aria-pressed="false">Every entry</button><button data-lt="feed" aria-pressed="false">Phone feed</button></div></div>
+<div class="chain" id="chainBar"></div>
+<p class="sumline" id="hSum"></p>
+<div class="scroll"><table class="stack" id="hTable"></table></div>
+</section>
+
+<!-- MERCHANTS -->
+<section class="view hide" id="v-merchants">
+<div class="tbar"><h2 data-i="merTitle">Merchant consent scores</h2></div>
+<p class="small" style="margin-top:-8px">Share of each merchant’s debits that matched what users approved, pooled anonymously across users. Sample community data.</p>
+<div id="mList"></div>
+</section>
+
+<!-- HOW -->
+<section class="view hide" id="v-how">
+<div class="tbar"><h2 data-i="howTitle">How Mandate Mirror works</h2></div>
+<div id="howOut"></div>
+</section>
+<!-- EVIDENCE -->
+<section class="view hide" id="v-evidence">
+<div class="tbar"><h2 data-i="evTitle">What real people and real messages told us</h2><button class="btn" id="evDl">Download evidence.js</button></div>
+<p class="small" style="margin-top:-8px;max-width:78ch">Nothing on this page is invented. It shows only what the team collected: a street survey, real bank messages run through the parser, and what people in banking said. Empty sections stay empty.</p>
+<div id="evidOut"></div>
+</section>
+
+<!-- EVAL -->
+<section class="view hide" id="v-eval">
+<div class="tbar"><h2 data-i="evalTitle">How accurate is the offer check?</h2><button class="btn" id="evRun">Run all tests again</button></div>
+<div id="evalOut"></div>
+</section>
+</main>
+<footer>Mandate Mirror prototype · Team Ctrl Freaks, VVCE Mysuru · Simulated SMS, fictional merchants and banks. Never asks for a bank login, UPI PIN or OTP.</footer>
+</div>
+</div>
+
+<!-- approve dialog -->
+<div class="dlg hide" id="dlg" role="dialog" aria-modal="true" aria-labelledby="dTitle">
+<div class="dbox">
+<h3 id="dTitle"></h3>
+<p id="dBody"></p>
+<div id="dGuard"></div>
+<label id="dChkRow"><input type="checkbox" id="dChk"> <span id="dChkLbl">I have checked the merchant and amount</span></label>
+<div class="dact"><button class="btn" id="dCancel">Cancel</button><button class="btn pri" id="dOk" disabled>Approve debit</button></div>
+</div>
+</div>
+
+<!-- manage drawer -->
+<div class="dlg hide" id="mdlg" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+<div class="dbox wide" id="mBody"></div>
+</div>
+
+<!-- settings -->
+<div class="dlg hide" id="sdlg" role="dialog" aria-modal="true" aria-labelledby="sTitle">
+<div class="dbox">
+<h3 id="sTitle">Settings</h3>
+<div class="sets">
+<label class="switch"><input type="checkbox" id="sVoice"> Read risky debits aloud</label>
+<label class="switch"><input type="checkbox" id="sGuard"> Trusted-person co-approval</label>
+<div class="grid2">
+<label>Trusted person<input id="sGName" type="text" autocomplete="off"></label>
+<label>For debits that fail the check above (₹)<input id="sGTh" type="number" min="0" step="100"></label>
+</div>
+<p class="small">For parents and grandparents: when a debit does not match their consent, approving it needs a second yes from someone they trust. Blocking never does.</p>
+<label>Theme<select id="sTheme"><option value="">Light (default)</option><option value="dark">Dark</option></select></label>
+</div>
+<div class="dact"><button class="btn pri" id="sDone">Done</button></div>
+</div>
+</div>
+
+<!-- tour -->
+<div class="tour hide" id="tour" role="dialog" aria-live="polite" aria-labelledby="tourT">
+<div class="tstep small" id="tourN"></div>
+<h3 id="tourT"></h3>
+<p id="tourP"></p>
+<div class="dact"><button class="btn ghost" id="tourEnd">End tour</button><button class="btn" id="tourBack">Back</button><button class="btn pri" id="tourNext">Next</button></div>
+</div>
+
+<div class="toast hide" id="toast" role="status"><span id="tMsg"></span><button id="tUndo">Undo</button></div>
+
+
+<script src="js/engine.js"></script>
+<script src="js/data.js"></script>
+<script src="js/gap.js"></script>
+<script src="js/evalcases.js"></script>
+<script src="js/evidence.js"></script>
+<script src="js/assistant.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

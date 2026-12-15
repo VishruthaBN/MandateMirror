@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#070B16">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mandate Mirror · Every AutoPay, checked against what you agreed to</title>
+<meta name="description" content="Mandate Mirror holds every UPI AutoPay, card mandate and e-NACH debit until it matches the consent you gave.">
+<link rel="icon" href="assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400;500&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Kannada:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/assistant.css">
+</head>
+<body>
+
+<header class="nav">
+<div class="wrap navin">
+<a class="logo" href="#top" aria-label="Mandate Mirror home"><img src="assets/logo.svg" width="28" height="28" alt="">Mandate Mirror</a>
+<nav aria-label="Page"><a href="#problem">Why</a><a href="#how">How it works</a><a href="#product">Product</a><a href="#vs">vs UPI apps</a><a href="#trust">Trust</a><a href="#business">For banks</a><a href="#next">What’s next</a><a href="#ask" data-open-ask>Ask</a></nav>
+<a class="btn pri" href="app.html">Open the app</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap herogrid">
+<div class="herocopy">
+<h1>Every AutoPay, held up to what you agreed.</h1>
+<p class="lede">Mandate Mirror reads your bank’s pre-debit notice, compares it with the consent you gave, and holds anything that doesn’t match. UPI AutoPay, card mandates, e-NACH and wallet reloads, in one place.</p>
+<div class="cta"><a class="btn pri lg" href="app.html">Open the live demo</a><a class="btn lg" href="app.html#tour">Take the 2-minute tour</a></div>
+<p class="assure"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg>Never asks for your bank login, UPI PIN or OTP.</p>
+</div>
+
+<div class="mirror" id="mirror" aria-live="polite">
+<div class="mtabs" role="tablist" aria-label="Example debits" id="mtabs"></div>
+<div class="mpanes">
+<div class="mpane"><div class="mhead">What you agreed to</div><dl id="mLeft"></dl></div>
+<div class="seam" aria-hidden="true"></div>
+<div class="mpane"><div class="mhead">What’s about to be debited</div><dl id="mRight"></dl></div>
+</div>
+<div class="mverdict" id="mVerdict"></div>
+</div>
+</div>
+</section>
+
+<section class="built">
+<div class="wrap builtin">
+<span class="bl">Built on the 2025–26 rules</span>
+<ul>
+<li><b>RBI E-mandate Framework, 2026</b><span>24-hour pre-debit notice with opt-out</span></li>
+<li><b>NPCI circular OC-223</b><span>All UPI AutoPays visible in any UPI app</span></li>
+<li><b>RBI Integrated Ombudsman Scheme, 2026</b><span>Free escalation after 30 days</span></li>
+<li><b>Account Aggregator</b><span>Consent-based statement access</span></li>
+</ul>
+</div>
+</section>
+
+<section class="sec" id="problem">
+<div class="wrap">
+<h2 class="h2">Set up once. Debited for years.</h2>
+<p class="intro">About 5% of UPI’s 20 billion-plus monthly payments are AutoPay debits, before you count cards and e-NACH. Each one was approved once, often in a hurry, and then forgotten. Three things go wrong.</p>
+<div class="probs">
+<article><div class="pmoney num">₹799 <span>to</span> ₹999</div><h3>Prices creep up</h3><p>A broadband plan rises 25% in six months. Each step is small enough to miss in an SMS.</p></article>
+<article><div class="pmoney num">₹4,800</div><h3>“Cancelled” still charges</h3><p>A gym mandate keeps debiting ₹1,200 a month, four months after it was revoked.</p></article>
+<article><div class="pmoney num">Day 1</div><h3>Free trials that aren’t</h3><p>The offer says 7 days free. The mandate takes the first payment today, with a limit of up to ₹499.</p></article>
+</div>
+</div>
+</section>
+
+<section class="sec alt" id="how">
+<div class="wrap">
+<h2 class="h2">How it works</h2>
+<ol class="flow">
+<li><h3>The notice arrives</h3><p>Banks must send a pre-debit notice at least 24 hours before every e-mandate debit.</p></li>
+<li><h3>Read on your phone</h3><p>Amount, merchant, mandate reference, date and UPI ID are pulled out of the SMS on the device.</p></li>
+<li><h3>Checked against your consent</h3><p>Ten explainable signals: amount, limit, payee, look-alike IDs, duplicates, trials, community score.</p></li>
+<li><h3>You decide, the bank acts</h3><p>Approve, block, or let the timer block it. A block becomes the bank’s own opt-out, sealed in your ledger.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="sec" id="product">
+<div class="wrap">
+<h2 class="h2">One place for every debit you ever approved</h2>
+<div class="shot"><div class="chrome"><i></i><i></i><i></i><span>mandatemirror.app</span></div><img src="assets/app-dashboard.png" alt="Mandate Mirror approvals screen: four debits waiting, each with a risk score and the reasons behind it"></div>
+<div class="feats">
+<div><h3>Approval queue</h3><p>Every debit waits for your yes, sorted by risk, with each reason’s points shown.</p></div>
+<div><h3>Offer check</h3><p>Compare the offer with the mandate before approving: MATCH, REVIEW or MISMATCH, with evidence.</p></div>
+<div><h3>Cash-flow guard</h3><p>See which EMI will bounce before salary day, and what to move or pause.</p></div>
+<div><h3>Hidden subscriptions</h3><p>Scan a statement to find recurring debits you forgot, and the ones still charging after you cancelled.</p></div>
+<div><h3>Disputes</h3><p>A drafted complaint to your bank, with the RBI rules and deadlines, and the path to the Ombudsman.</p></div>
+<div><h3>Trusted-person co-approval</h3><p>Risky debits on a parent’s account need a second yes from someone they trust.</p></div>
+<div><h3>Android app, live</h3><p>The phone app reads real bank notifications as they arrive and checks them with the same engine. No SMS permission needed.</p></div>
+<div><h3>Kannada and voice</h3><p>The main screens in ಕನ್ನಡ, and risky debits read aloud for people who don’t read English SMS.</p></div>
+<div><h3>Consent ledger</h3><p>Every decision sealed with SHA-256, so the record holds up in a dispute.</p></div>
+</div>
+</div>
+</section>
+
+<section class="sec alt" id="vs">
+<div class="wrap">
+<h2 class="h2">UPI apps manage mandates. We check every debit.</h2>
+<p class="intro">Since 31 December 2025 every UPI app must show all your UPI AutoPays and let you pause or revoke them. That’s useful, and it isn’t the same as checking each debit against what you agreed to.</p>
+<div class="vs">
+<div class="vsrow vshead"><span></span><span>UPI app AutoPay screen</span><span>Mandate Mirror</span></div>
+<div class="vsrow"><span>A debit is coming</span><span>You’re notified. If you do nothing, it’s paid.</span><span>Checked against your consent. If it fails and you do nothing, it’s blocked.</span></div>
+<div class="vsrow"><span>Price rise, duplicate, look-alike UPI ID</span><span>You have to spot it</span><span>Flagged with the exact difference</span></div>
+<div class="vsrow"><span>Free trial billed on day one</span><span>Found after paying</span><span>Caught before you approve</span></div>
+<div class="vsrow"><span>Card mandates, e-NACH, wallet reloads</span><span>Not covered</span><span>All in one place</span></div>
+<div class="vsrow"><span>Cancelled but still charging</span><span>Not detected</span><span>Found, with the complaint drafted</span></div>
+</div>
+<p class="vsnote">We’d rather be inside banks and UPI apps than compete with them: Mandate Mirror is built to ship as an SDK.</p>
+</div>
+</section>
+
+<section class="sec field hide" id="field">
+<div class="wrap">
+<h2 class="h2">What we heard in Mysuru</h2>
+<div class="fieldgrid" id="fieldOut"></div>
+</div>
+</section>
+
+<section class="sec ink" id="trust">
+<div class="wrap trustgrid">
+<div>
+<h2 class="h2">Measured in the open</h2>
+<p>The offer check runs on fixed rules, not an AI model, so every verdict can be traced to the exact words it came from. We test it on 100 synthetic cases and a held-out set, and we publish our misses.</p>
+<a class="btn gold" href="app.html#eval">See every test case</a>
+</div>
+<dl class="scores">
+<div><dt>11 of 15</dt><dd>right on the first blind run, with one false clear. We fixed those patterns.</dd></div>
+<div><dt>0</dt><dd>false clears on the current test set: no bad mandate marked as safe.</dd></div>
+<div><dt>Next</dt><dd>real screenshots from real apps, with every failure added to the log.</dd></div>
+</dl>
+</div>
+<div class="wrap privacy">
+<div><h3>Your money stays yours</h3><p>No bank login, UPI PIN, OTP or card number, ever. The bank’s opt-out still needs your own authentication.</p></div>
+<div><h3>Your data stays on the phone</h3><p>Messages are read on the device; only the extracted fields are kept. Designed for the DPDP Act, 2023.</p></div>
+<div><h3>Proof nobody can edit</h3><p>Every decision is sealed with SHA-256 of the one before it, so a changed record shows at once.</p></div>
+</div>
+</section>
+
+<section class="sec" id="business">
+<div class="wrap">
+<h2 class="h2">Free for people. Paid for by fewer disputes.</h2>
+<div class="biz">
+<div><h3>People</h3><p class="price">Free</p><p>The full consent gate, cash-flow guard and dispute drafts. Every rupee kept is the pitch.</p></div>
+<div class="feature"><h3>Banks and UPI apps</h3><p class="price">Licence</p><p>The parser and consent gate as an SDK inside their own app. Fewer mandate disputes, chargebacks and complaints that reach the Ombudsman.</p></div>
+<div><h3>Merchants</h3><p class="price">Consent score</p><p>A public score for billing that matches what customers agreed to. Honest merchants can show it at checkout.</p></div>
+</div>
+</div>
+</section>
+
+<section class="sec" id="next">
+<div class="wrap">
+<h2 class="h2">Built to grow from one phone to every bank app</h2>
+<p class="lede">The same rules engine runs in the browser, on Android and, next, inside the apps people already use. Each step below reuses what exists today.</p>
+<ol class="road">
+<li><span class="when">Now</span><h3>On your phone</h3><p>Reads bank notifications on the device, checks every AutoPay, keeps a sealed ledger. Works offline.</p></li>
+<li><span class="when">Next</span><h3>Family and statements</h3><p>One family view across a parent’s and a child’s phone. Bank statements through RBI’s Account Aggregator, with consent, to find forgotten subscriptions automatically.</p></li>
+<li><span class="when">With partners</span><h3>Inside bank and UPI apps</h3><p>The consent check as an SDK, so a mismatch is stopped by the bank itself. Merchant consent scores that honest billers can show at checkout.</p></li>
+<li><span class="when">Later</span><h3>For everyone in India</h3><p>More Indian languages, voice-first use for first-time digital users, an iPhone app, and an assistant that answers in your language.</p></li>
+</ol>
+<div class="scale">
+<div><b>Same engine everywhere</b><span>One JavaScript rules engine for web, Android and a future bank SDK. No server needed to check a debit.</span></div>
+<div><b>Private by design</b><span>Messages stay on the phone. Only merchant, amount and date are ever stored, which keeps costs low at scale.</span></div>
+<div><b>Open to add to</b><span>New banks’ SMS formats, new checks and new assistant answers are each a small, tested addition.</span></div>
+</div>
+</div>
+</section>
+
+<section class="sec alt local">
+<div class="wrap localgrid">
+<div>
+<h2 class="h2">Made in Mysuru, for parents too</h2>
+<p>A ಕನ್ನಡ interface and spoken alerts for people who don’t read English SMS. Trusted-person co-approval for older parents, who are the first target of “just approve this” calls.</p>
+</div>
+<blockquote lang="kn">ನಿಮ್ಮ ಒಪ್ಪಿಗೆ ಇಲ್ಲದೆ ಒಂದು ರೂಪಾಯಿಯೂ ಖಾತೆಯಿಂದ ಹೋಗುವುದಿಲ್ಲ<cite lang="en">Not one rupee leaves your account without your yes.</cite></blockquote>
+</div>
+</section>
+
+<section class="final">
+<div class="wrap finalin">
+<h2>See it catch a bad debit.</h2>
+<p>The demo runs in your browser with fictional banks and merchants. Two minutes, start to finish.</p>
+<div class="cta"><a class="btn gold lg" href="app.html#tour">Start the tour</a><a class="btn ghostlight lg" href="app.html">Open the app</a></div>
+</div>
+</section>
+</main>
+
+<footer class="foot">
+<div class="wrap footin">
+<div><a class="logo" href="#top"><img src="assets/logo.svg" width="24" height="24" alt="">Mandate Mirror</a><p>Team Ctrl Freaks · VVCE, Mysuru · Make for Mysuru 2026</p></div>
+<p class="scope">This is a working prototype. The SMS feed, banks and merchants are simulated, and a website cannot read SMS or stop a debit. The phone app would act on the bank’s pre-debit notice and opt-out.</p>
+</div>
+</footer>
+
+<script src="js/engine.js"></script>
+<script src="js/gap.js"></script>
+<script src="js/evidence.js"></script>
+<script src="js/site.js"></script>
+<script src="js/assistant.js"></script>
+<script>window.MMAssistant && MMAssistant.create({});</script>
+</body>
+</html>
